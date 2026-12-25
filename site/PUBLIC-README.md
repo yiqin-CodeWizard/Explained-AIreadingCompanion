@@ -2,9 +2,9 @@
 
 **Highlight a phrase. Understand it in context. Keep reading.**
 
-utopia-ft.com is the official website of Explained, an AI reading assistant for Chrome.
+explained.symmetriad-ai.com is the official website of Explained, an AI reading assistant for Chrome.
 
-[Visit Explained](https://www.utopia-ft.com/) · [Try a practice article](https://www.utopia-ft.com/try/) · [Open-source code](https://github.com/yiqin-CodeWizard/explained)
+[Visit Explained](https://explained.symmetriad-ai.com/) · [Try a practice article](https://explained.symmetriad-ai.com/try/) · [Open-source code](https://github.com/yiqin-CodeWizard/explained)
 
 ## Why I built Explained
 
@@ -20,15 +20,15 @@ Explained is for people with the same reading habits: students working through u
 
 ## Try it
 
-Visit the [download and setup page](https://www.utopia-ft.com/download/) for installation instructions and the extension download. The **Pick a story. Find a new idea.** section has three short research readings adapted from Anthropic, OpenAI, and DeepSeek, with original-source links and translated Chinese editions.
+Visit the [download and setup page](https://explained.symmetriad-ai.com/download/) for installation instructions and the extension download. The **Pick a story. Find a new idea.** section has three short research readings adapted from Anthropic, OpenAI, and DeepSeek, with original-source links and translated Chinese editions.
 
 The page is available in English, 简体中文, 繁體中文, and Mixed: English articles with selected Chinese terms. After enabling lookups in the installed extension, highlight a phrase, then click the selection icon or press Ctrl+X (⌘X on Mac). Selecting or copying alone sends nothing.
 
-The default download is **extension-wasm-offline v0.2.1**, the Explained API edition, loaded through Chrome's **Load unpacked** option. It requires internet access and your own **DeepSeek API key**. Model and search calls are billed to your DeepSeek API account. Setup verifies the key before enabling lookups. Triggered lookups send selected text and optional nearby context to DeepSeek's official APIs; News, time-sensitive queries and Explain a little more also use web search. The key stays only in session memory; preferences are stored locally. Re-enter the key after restarting Chrome or reloading/updating the extension. The shared privacy notice distinguishes the API edition from the earlier website editions. Read the [privacy notice](https://www.utopia-ft.com/privacy.html) before enabling lookups.
+The default download is **extension-wasm-offline v0.2.2**, the Explained API edition, loaded through Chrome's **Load unpacked** option. It requires internet access and your own **DeepSeek API key**. Model and search calls are billed to your DeepSeek API account. Setup verifies the key before enabling lookups. Triggered lookups send selected text and optional nearby context to DeepSeek's official APIs; News, time-sensitive queries and Explain a little more also use web search. The key stays only in session memory; preferences are stored locally. Re-enter the key after restarting Chrome or reloading/updating the extension. The shared privacy notice distinguishes the API edition from the earlier website editions. Read the [privacy notice](https://explained.symmetriad-ai.com/privacy.html) before enabling lookups.
 
-Need help? Read the [troubleshooting guide](https://www.utopia-ft.com/help/) or [set up a DeepSeek API key](https://www.utopia-ft.com/guides/deepseek-api-key/).
+Need help? Read the [troubleshooting guide](https://explained.symmetriad-ai.com/help/) or [set up a DeepSeek API key](https://explained.symmetriad-ai.com/guides/deepseek-api-key/).
 
-Explore the [reading guides](https://www.utopia-ft.com/guides/) for research and context workflows. See [versions and manual updates](https://www.utopia-ft.com/changelog/) before updating an unpacked extension.
+Explore the [reading guides](https://explained.symmetriad-ai.com/guides/) for research and context workflows. See [versions and manual updates](https://explained.symmetriad-ai.com/changelog/) before updating an unpacked extension.
 
 ## About this repository
 

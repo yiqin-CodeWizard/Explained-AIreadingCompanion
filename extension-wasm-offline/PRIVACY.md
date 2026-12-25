@@ -1,4 +1,4 @@
-# extension-wasm-offline — privacy (v0.2.1)
+# extension-wasm-offline — privacy (v0.2.2)
 
 This variant uses official DeepSeek APIs with a key supplied by each user. The developer operates no lookup server. No DeepSeek website login, connection tab or proof-of-work module is used.
 
@@ -26,10 +26,10 @@ Use Welcome/API settings to replace the key. Use the toolbar to pause globally, 
 
 DeepSeek receives submitted text, search queries, authentication and ordinary network metadata, and handles these under its current terms and API policies. Original-source links open external websites when clicked. The optional practice article is on the public Explained website. Check DeepSeek's policies before submitting sensitive material. Removing this extension does not remove information retained by external services.
 
-This policy applies to this variant's v0.2.1 API edition. Other variants and earlier versions may still use the website connection and their existing policies. The local privacy.html contains the corresponding readable disclosure; site builds must preserve this independent policy.
+This policy applies to this variant's v0.2.2 API edition. Other variants and earlier versions may still use the website connection and their existing policies. The local privacy.html contains the corresponding readable disclosure; site builds must preserve this independent policy.
 
 ## Limited Use and contact
 
 Explained’s use of information received from Google/Chrome APIs will adhere to the Chrome Web Store User Data Policy, including its Limited Use requirements. The developer does not sell user data, use it for personalized advertising or unrelated purposes, or use it for creditworthiness or lending decisions.
 
-Full policy and support: https://www.utopia-ft.com/privacy.html. These commitments describe the extension and developer and do not promise zero retention or no training by DeepSeek.
+Full policy and support: https://explained.symmetriad-ai.com/privacy.html. These commitments describe the extension and developer and do not promise zero retention or no training by DeepSeek.

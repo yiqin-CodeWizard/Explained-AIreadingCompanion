@@ -2,7 +2,7 @@
 
 **Highlight a phrase. Understand it in context. Keep reading.**
 
-[Official website](https://www.utopia-ft.com/) · [Download & setup](https://www.utopia-ft.com/download/) · [Reading guides](https://www.utopia-ft.com/guides/) · [Privacy policy](https://www.utopia-ft.com/privacy.html)
+[Official website](https://explained.symmetriad-ai.com/) · [Download & setup](https://explained.symmetriad-ai.com/download/) · [Reading guides](https://explained.symmetriad-ai.com/guides/) · [Privacy policy](https://explained.symmetriad-ai.com/privacy.html)
 
 I built Explained for a very simple reason: I kept reading things I didn’t understand.
 
@@ -16,7 +16,7 @@ I’m now an independent developer and enterprise AI consultant, and I’m shari
 
 ## The current version
 
-The current public download is **Explained API edition v0.2.1**. It uses your own **DeepSeek API key** and requires internet access. Model and search usage is billed to your DeepSeek account. A DeepSeek website login does not replace an API key.
+The current public download is **Explained API edition v0.2.2**. It uses your own **DeepSeek API key** and requires internet access. Model and search usage is billed to your DeepSeek account. A DeepSeek website login does not replace an API key.
 
 The current extension source is in [`extension-wasm-offline/`](extension-wasm-offline/). The directory name is historical: this edition uses DeepSeek's official APIs and does not run AI offline. Its runtime matches the API release; Chrome Web Store packaging uses product-facing metadata and a padded store icon.
 
@@ -56,7 +56,7 @@ These are the five prepared Chrome Web Store screenshots for v0.2.1. They show t
 
 ## Try it in Chrome
 
-Visit the [official download and setup page](https://www.utopia-ft.com/download/) for the available installation options. The extension has been submitted to the Chrome Web Store; this README does not imply that its listing is already public.
+Visit the [official download and setup page](https://explained.symmetriad-ai.com/download/) for the available installation options. The extension has been submitted to the Chrome Web Store; this README does not imply that its listing is already public.
 
 To load the current source manually:
 
@@ -69,9 +69,9 @@ To load the current source manually:
 2. Extract the ZIP if needed. Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select the **extension-wasm-offline** directory containing `manifest.json`.
 3. In setup, enter your own DeepSeek API key, review nearby-context sharing, and choose **Enable lookups**. Setup verifies the key before enabling lookups.
 4. Open a normal HTML article, refresh any page that was already open, highlight a phrase, then click its icon or use the shortcut.
-5. Try the [practice articles](https://www.utopia-ft.com/try/), [context guide](https://www.utopia-ft.com/guides/explain-text-in-context/) or [research-reading guide](https://www.utopia-ft.com/guides/read-research-papers/).
+5. Try the [practice articles](https://explained.symmetriad-ai.com/try/), [context guide](https://explained.symmetriad-ai.com/guides/explain-text-in-context/) or [research-reading guide](https://explained.symmetriad-ai.com/guides/read-research-papers/).
 
-The API key is kept only in trusted session memory. Re-enter it after restarting Chrome or reloading/updating the extension. Preferences stay saved locally. For setup details, see the [API edition README](extension-wasm-offline/README.md) and [DeepSeek API key guide](https://www.utopia-ft.com/guides/deepseek-api-key/).
+The API key is kept only in trusted session memory. Re-enter it after restarting Chrome or reloading/updating the extension. Preferences stay saved locally. For setup details, see the [API edition README](extension-wasm-offline/README.md) and [DeepSeek API key guide](https://explained.symmetriad-ai.com/guides/deepseek-api-key/).
 
 ## Your reading, with your permission
 

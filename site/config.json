@@ -1,12 +1,14 @@
 {
-  "url": "https://www.utopia-ft.com/",
+  "url": "https://explained.symmetriad-ai.com/",
   "repository": "https://github.com/yiqin-CodeWizard/explained",
   "defaultTopic": "drug-development",
   "downloadEdition": "extension-wasm-offline",
-  "downloadSha256": "5ef7b00817f3ccd4a0d14b037fbabe300d05fa1e70d274d8e80d48337bb6ab04",
-  "customDomain": "www.utopia-ft.com",
+  "downloadSha256": "0ac53d6201b8b43c58d10e764e08e9cfa8ac6b9da97950436bdeb4856ca2de8c",
+  "customDomain": "explained.symmetriad-ai.com",
   "legacySiteURLs": [
-    "https://yiqin-codewizard.github.io/explained-site/"
+    "https://yiqin-codewizard.github.io/explained-site/",
+    "https://www.utopia-ft.com/",
+    "https://utopia-ft.com/"
   ],
   "siteRepository": "https://github.com/yiqin-CodeWizard/explained-site"
 }

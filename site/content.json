@@ -63,12 +63,12 @@
       "source": "Source on GitHub",
       "privacy": "Privacy",
       "installTitle": "One small setup. A world to read.",
-      "installIntro": "Download extension-wasm-offline v0.2.1, the Explained API edition for Chrome. It requires your own DeepSeek API key and internet access; model and search calls are billed to your DeepSeek account.",
-      "install1": "Download and unzip the v0.2.1 API edition.",
+      "installIntro": "Download extension-wasm-offline v0.2.2, the Explained API edition for Chrome. It requires your own DeepSeek API key and internet access; model and search calls are billed to your DeepSeek account.",
+      "install1": "Download and unzip the v0.2.2 API edition.",
       "install2": "Open <code>chrome://extensions</code> and enable <strong>Developer mode</strong>.",
       "install3": "Choose <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code>.",
       "install4": "Enter your <strong>DeepSeek API key</strong> in setup, select <strong>Enable lookups</strong>, then <strong>Start exploring</strong>. Refresh any reading page already open.",
-      "downloadZip": "Download v0.2.1 ZIP",
+      "downloadZip": "Download v0.2.2 ZIP",
       "skip": "Skip to the practice article",
       "articleOptions": "Choose a practice article",
       "readingLanguage": "Choose your reading language",
@@ -95,7 +95,7 @@
       "categoryMedicine": "AI & MEDICINE",
       "categoryScience": "MATHEMATICS & DISCOVERY",
       "categoryAI": "AI & LONG CONTEXT",
-      "officialSite": "utopia-ft.com is the official website of Explained, an AI reading assistant for Chrome."
+      "officialSite": "explained.symmetriad-ai.com is the official website of Explained, an AI reading assistant for Chrome."
     },
     "zh-CN": {
       "navHow": "如何使用",
@@ -149,12 +149,12 @@
       "source": "GitHub 源代码",
       "privacy": "隐私说明",
       "installTitle": "简单设置，读懂更多。",
-      "installIntro": "下载 extension-wasm-offline v0.2.1，即 Explained 的 Chrome API 版。需要自备 DeepSeek API 密钥及网络连接；模型与搜索调用由你的 DeepSeek 账户计费。",
-      "install1": "下载 v0.2.1 API 版并解压。",
+      "installIntro": "下载 extension-wasm-offline v0.2.2，即 Explained 的 Chrome API 版。需要自备 DeepSeek API 密钥及网络连接；模型与搜索调用由你的 DeepSeek 账户计费。",
+      "install1": "下载 v0.2.2 API 版并解压。",
       "install2": "打开 <code>chrome://extensions</code> 并启用<strong>开发者模式</strong>。",
       "install3": "选择<strong>加载已解压的扩展程序</strong>，并找到包含 <code>manifest.json</code> 的文件夹。",
       "install4": "在设置中填入 <strong>DeepSeek API 密钥</strong>，点击 <strong>Enable lookups</strong>，再点击 <strong>Start exploring</strong>。已打开的阅读页面请刷新一次。",
-      "downloadZip": "下载 v0.2.1 ZIP",
+      "downloadZip": "下载 v0.2.2 ZIP",
       "skip": "跳至体验文章",
       "articleOptions": "选择一篇体验文章",
       "readingLanguage": "选择阅读语言",
@@ -181,7 +181,7 @@
       "categoryMedicine": "AI 与医学",
       "categoryScience": "数学与科学发现",
       "categoryAI": "AI 与长上下文",
-      "officialSite": "utopia-ft.com 是 Explained（Chrome AI 阅读助手）的官方网站。"
+      "officialSite": "explained.symmetriad-ai.com 是 Explained（Chrome AI 阅读助手）的官方网站。"
     },
     "zh-TW": {
       "navHow": "如何使用",
@@ -235,12 +235,12 @@
       "source": "GitHub 原始碼",
       "privacy": "隱私說明",
       "installTitle": "簡單設定，讀懂更多。",
-      "installIntro": "下載 extension-wasm-offline v0.2.1，即 Explained 的 Chrome API 版。需要自備 DeepSeek API 金鑰及網路連線；模型與搜尋呼叫由你的 DeepSeek 帳戶計費。",
-      "install1": "下載 v0.2.1 API 版並解壓縮。",
+      "installIntro": "下載 extension-wasm-offline v0.2.2，即 Explained 的 Chrome API 版。需要自備 DeepSeek API 金鑰及網路連線；模型與搜尋呼叫由你的 DeepSeek 帳戶計費。",
+      "install1": "下載 v0.2.2 API 版並解壓縮。",
       "install2": "開啟 <code>chrome://extensions</code> 並啟用<strong>開發人員模式</strong>。",
       "install3": "選擇<strong>載入未封裝項目</strong>，並找到包含 <code>manifest.json</code> 的資料夾。",
       "install4": "在設定中填入 <strong>DeepSeek API 金鑰</strong>，點擊 <strong>Enable lookups</strong>，再點擊 <strong>Start exploring</strong>。已開啟的閱讀頁面請重新整理一次。",
-      "downloadZip": "下載 v0.2.1 ZIP",
+      "downloadZip": "下載 v0.2.2 ZIP",
       "skip": "跳至體驗文章",
       "articleOptions": "選擇一篇體驗文章",
       "readingLanguage": "選擇閱讀語言",
@@ -267,7 +267,7 @@
       "categoryMedicine": "AI 與醫學",
       "categoryScience": "數學與科學發現",
       "categoryAI": "AI 與長上下文",
-      "officialSite": "utopia-ft.com 是 Explained（Chrome AI 閱讀助手）的官方網站。"
+      "officialSite": "explained.symmetriad-ai.com 是 Explained（Chrome AI 閱讀助手）的官方網站。"
     },
     "mixed": {
       "navHow": "How it works",
@@ -321,12 +321,12 @@
       "source": "Source on GitHub",
       "privacy": "Privacy",
       "installTitle": "One small setup. A world to read.",
-      "installIntro": "Download extension-wasm-offline v0.2.1, the Explained API edition for Chrome. It requires your own DeepSeek API key and internet access; model and search calls are billed to your DeepSeek account.",
-      "install1": "Download and unzip the v0.2.1 API edition.",
+      "installIntro": "Download extension-wasm-offline v0.2.2, the Explained API edition for Chrome. It requires your own DeepSeek API key and internet access; model and search calls are billed to your DeepSeek account.",
+      "install1": "Download and unzip the v0.2.2 API edition.",
       "install2": "Open <code>chrome://extensions</code> and enable <strong>Developer mode</strong>.",
       "install3": "Choose <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code>.",
       "install4": "Enter your <strong>DeepSeek API key</strong> in setup, select <strong>Enable lookups</strong>, then <strong>Start exploring</strong>. Refresh any reading page already open.",
-      "downloadZip": "Download v0.2.1 ZIP",
+      "downloadZip": "Download v0.2.2 ZIP",
       "skip": "Skip to the practice article",
       "articleOptions": "Choose a practice article",
       "readingLanguage": "Choose your reading language",
@@ -353,7 +353,7 @@
       "categoryMedicine": "AI & MEDICINE",
       "categoryScience": "MATHEMATICS & DISCOVERY",
       "categoryAI": "AI & LONG CONTEXT",
-      "officialSite": "utopia-ft.com is the official website of Explained, an AI reading assistant for Chrome."
+      "officialSite": "explained.symmetriad-ai.com is the official website of Explained, an AI reading assistant for Chrome."
     }
   },
   "articles": {
