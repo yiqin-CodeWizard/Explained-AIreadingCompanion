@@ -3,7 +3,7 @@
     "en": {
       "eyebrow": "A LITTLE HELP, RIGHT HERE",
       "title": "Find your way back to reading.",
-      "lead": "Start with the symptom you see. These steps apply to the extension-wasm-offline v0.2.1 API edition.",
+      "lead": "Start with the symptom you see. These steps apply to the extension-wasm-offline v0.2.2 API edition.",
       "sections": [
         {
           "id": "first-lookup",
@@ -91,7 +91,7 @@
     "zh-CN": {
       "eyebrow": "需要时，帮你一下",
       "title": "找回顺畅阅读的节奏。",
-      "lead": "从你遇到的现象开始排查。以下步骤适用于 extension-wasm-offline v0.2.1 API 版。",
+      "lead": "从你遇到的现象开始排查。以下步骤适用于 extension-wasm-offline v0.2.2 API 版。",
       "sections": [
         {
           "id": "first-lookup",
@@ -179,7 +179,7 @@
     "zh-TW": {
       "eyebrow": "需要時，幫你一下",
       "title": "找回順暢閱讀的節奏。",
-      "lead": "從你遇到的現象開始排查。以下步驟適用於 extension-wasm-offline v0.2.1 API 版。",
+      "lead": "從你遇到的現象開始排查。以下步驟適用於 extension-wasm-offline v0.2.2 API 版。",
       "sections": [
         {
           "id": "first-lookup",
@@ -269,7 +269,7 @@
     "en": {
       "eyebrow": "ONE KEY, YOUR OWN ACCOUNT",
       "title": "Set up your DeepSeek API key.",
-      "lead": "Connect Explained to your own DeepSeek API account, then choose when to send a reading lookup. This guide covers v0.2.1.",
+      "lead": "Connect Explained to your own DeepSeek API account, then choose when to send a reading lookup. This guide covers v0.2.2.",
       "sections": [
         {
           "id": "get-key",
@@ -353,7 +353,7 @@
     "zh-CN": {
       "eyebrow": "一个密钥，连接你自己的账户",
       "title": "设置你的 DeepSeek API 密钥。",
-      "lead": "将 Explained 连接到你自己的 DeepSeek API 账户，再由你决定何时发送阅读查询。本教程适用于 v0.2.1。",
+      "lead": "将 Explained 连接到你自己的 DeepSeek API 账户，再由你决定何时发送阅读查询。本教程适用于 v0.2.2。",
       "sections": [
         {
           "id": "get-key",
@@ -489,7 +489,7 @@
           "id": "deeper",
           "title": "Use a longer explanation for one remaining question",
           "paragraphs": [
-            "If the short answer leaves a gap, choose Explain a little more. In v0.2.1 this starts a fresh web search and requests a more detailed explanation. Open relevant source links before relying on a claim.",
+            "If the short answer leaves a gap, choose Explain a little more. In v0.2.2 this starts a fresh web search and requests a more detailed explanation. Open relevant source links before relying on a claim.",
             "Keep it short returns to the cached short answer. News serves a different purpose: it searches for recent developments, so use it when you want follow-up coverage rather than a definition of the original sentence."
           ],
           "items": [],
@@ -567,7 +567,7 @@
           "id": "deeper",
           "title": "围绕尚未理解的问题深入一步",
           "paragraphs": [
-            "简短解释仍有缺口时，可以点击 Explain a little more。v0.2.1 会重新进行网络搜索，并请求更详细的解释。依赖某项说法之前，先打开有关来源。",
+            "简短解释仍有缺口时，可以点击 Explain a little more。v0.2.2 会重新进行网络搜索，并请求更详细的解释。依赖某项说法之前，先打开有关来源。",
             "Keep it short 会返回缓存的简短回答。News 的用途不同：它搜索近期发展，适合追踪后续消息，不是对原句下定义的必要步骤。"
           ],
           "items": [],
@@ -743,22 +743,23 @@
     "en": {
       "eyebrow": "KNOW WHAT YOU ARE INSTALLING",
       "title": "Versions and manual updates.",
-      "lead": "The current default download is extension-wasm-offline v0.2.1, the API edition. Website improvements do not automatically update an installed extension.",
+      "lead": "The current default download is extension-wasm-offline v0.2.2, the API edition. Website improvements do not automatically update an installed extension.",
       "sections": [
         {
           "id": "current",
-          "title": "v0.2.1 — API edition",
+          "title": "v0.2.2 — API edition",
           "paragraphs": [],
           "items": [
             "Explanations use DeepSeek’s official model API with your own key. News, time-sensitive queries and Explain a little more also use DeepSeek Search.",
             "Lookups start from the selection icon or Ctrl+X (⌘X on Mac). Highlighting and copying alone send nothing.",
             "Setup verifies a supplied key. The key stays only in trusted session memory; re-enter it after restarting Chrome or reloading/updating the extension. Reading-page scripts receive sanitized settings.",
-            "Keep it short restores the cached answer; pausing, closing or changing relevant settings cancels active work."
+            "Keep it short restores the cached answer; pausing, closing or changing relevant settings cancels active work.",
+            "v0.2.2 changes website, practice and privacy links only; lookup behavior and permissions are unchanged."
           ],
           "links": [
             {
               "page": "download",
-              "label": "Download v0.2.1 and verify its checksum"
+              "label": "Download v0.2.2 and verify its checksum"
             },
             {
               "page": "apiKey",
@@ -803,22 +804,23 @@
     "zh-CN": {
       "eyebrow": "知道自己安装了什么",
       "title": "版本记录与手动更新。",
-      "lead": "当前默认下载是 extension-wasm-offline v0.2.1 API 版。网站更新不会自动更新已安装的扩展。",
+      "lead": "当前默认下载是 extension-wasm-offline v0.2.2 API 版。网站更新不会自动更新已安装的扩展。",
       "sections": [
         {
           "id": "current",
-          "title": "v0.2.1 — API 版",
+          "title": "v0.2.2 — API 版",
           "paragraphs": [],
           "items": [
             "使用自己的密钥调用 DeepSeek 官方模型 API。News、时效性查询和 Explain a little more 也会使用 DeepSeek Search。",
             "通过划选图标或 Ctrl+X（Mac 为 ⌘X）触发查询；仅划选或复制不会发送请求。",
             "设置时验证密钥。密钥仅保存在会话内存中，重启 Chrome 或重新加载／更新扩展后需重新输入；阅读页脚本只获得过滤后的设置。",
-            "Keep it short 恢复缓存回答；暂停、关闭或更改相关设置会取消正在进行的请求。"
+            "Keep it short 恢复缓存回答；暂停、关闭或更改相关设置会取消正在进行的请求。",
+            "v0.2.2 仅更新官网、练习页和隐私链接，查询行为及权限不变。"
           ],
           "links": [
             {
               "page": "download",
-              "label": "下载 v0.2.1 并核对校验和"
+              "label": "下载 v0.2.2 并核对校验和"
             },
             {
               "page": "apiKey",

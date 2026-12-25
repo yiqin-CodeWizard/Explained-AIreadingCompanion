@@ -1,6 +1,8 @@
 # Explained privacy and permissions
 
-Updated 2026-11-02. This policy covers **extension-wasm-offline version 0.2.1 (the current official API edition), the earlier API edition 0.2.1**, the legacy Explained, Explained Yellow and extension-wasm-offline version 0.1.5 editions, and the public Explained website. Version-specific differences are identified below. The maintainer is the independent Explained project under the GitHub account yiqin-CodeWizard. Explained is not affiliated with DeepSeek or Google.
+Updated 2026-12-25. This policy covers **extension-wasm-offline version 0.2.2 (the current official API edition), and earlier API editions 0.2.1 and 0.2.0**, the legacy Explained, Explained Yellow and extension-wasm-offline version 0.1.5 editions, and the public Explained website. Version-specific differences are identified below. The maintainer is the independent Explained project under the GitHub account yiqin-CodeWizard. Explained is not affiliated with DeepSeek or Google.
+
+Version 0.2.2 changes the public website, practice and policy links to explained.symmetriad-ai.com. The API edition 0.2.1 data handling, permissions and credential storage described below remain unchanged in 0.2.2.
 
 ## What you enable
 

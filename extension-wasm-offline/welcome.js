@@ -3,7 +3,7 @@ let saving = false;
 let opening = false;
 let configured = false;
 const editing = new URL(location.href).searchParams.get('edit') === '1';
-const siteURL = 'https://yiqin-codewizard.github.io/explained-site/';
+const siteURL = 'https://explained.symmetriad-ai.com/';
 function complete(focus = false) {
   $('setup').hidden = true; $('complete').hidden = false;
   if (focus) $('complete-title').focus();

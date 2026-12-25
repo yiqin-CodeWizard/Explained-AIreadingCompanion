@@ -36,7 +36,7 @@ Node 22+ and Python 3.9+ build the site without extra runtime dependencies. Brow
 - `../tools/sync-privacy.cjs`: copies that policy to root PRIVACY.md and each duplicate's bundled policy, avoiding version drift.
 - `../tools/build-site.cjs`: synchronizes and renders the policy into privacy.html and PRIVACY.md, renders the registered pages in each available language, copies assets and creates crawler metadata. It packages the API edition selected by config.json downloadEdition using tools/package-wasm-offline.py and includes its ZIP and matching checksum.
 
-The generated `_site/` directory is ignored by Git. It contains only public site files and the intended extension download, not the source checkout, prototypes or validation evidence. The default download is `extension-wasm-offline-v0.2.1.zip`; its name and version come from `extension-wasm-offline/manifest.json`. The ZIP contains `manifest.json` at its root. The API edition requires a user-provided DeepSeek API key and bills calls to that account.
+The generated `_site/` directory is ignored by Git. It contains only public site files and the intended extension download, not the source checkout, prototypes or validation evidence. The default download is `extension-wasm-offline-v0.2.2.zip`; its name and version come from `extension-wasm-offline/manifest.json`. The ZIP contains `manifest.json` at its root. The API edition requires a user-provided DeepSeek API key and bills calls to that account.
 
 Without JavaScript, all three articles, native language links, privacy information, installation instructions and downloads remain usable. JavaScript narrows the article area to one selection. The home page embeds the full sidebar-and-article experience; `/try/` provides a dedicated entry to the same reading component and content. The practice articles have no built-in term-preview buttons; the separate how-it-works section retains its labeled illustrative example. The installed reader handles text selection independently.
 
@@ -46,7 +46,7 @@ The real extension's local setup still records consent. Start exploring opens th
 
 ## GitHub Pages
 
-Production: `https://www.utopia-ft.com/`. The former GitHub Pages URL is retained in `config.json` as a legacy entry for already-published extension packages.
+Production: `https://explained.symmetriad-ai.com/`. Former GitHub Pages and utopia-ft.com URLs are retained in `config.json` as legacy entries for already-published extension packages. Keep old versioned downloads and route old content URLs to their corresponding new destinations on the Hub host during migration.
 
 The owner selected a separate public repository, `yiqin-CodeWizard/explained-site`, because their plan does not enable Pages on the private `explained` repository. The source repository `yiqin-CodeWizard/explained` is now open source under MIT. The public repository contains the generated `_site/` files, a short README, public policies and the intended extension download.
 

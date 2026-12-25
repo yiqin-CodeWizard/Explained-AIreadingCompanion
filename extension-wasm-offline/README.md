@@ -1,8 +1,8 @@
-# extension-wasm-offline — official API edition (v0.2.1)
+# extension-wasm-offline — official API edition (v0.2.2)
 
 The variant name is retained for continuity. Explanations and News require internet access and a user-provided DeepSeek API key; there is no longer a WASM/website connection dependency.
 
-1. Load this directory using Chrome → Extensions → Developer mode → Load unpacked, or extract the v0.2.1 ZIP first.
+1. Load this directory using Chrome → Extensions → Developer mode → Load unpacked, or extract the v0.2.2 ZIP first.
 2. In Welcome, supply a DeepSeek API key, choose nearby context sharing, then select **Enable lookups**. The key is verified using `/models`. The same key powers model and search calls.
 3. On a normal HTML reading page, highlight text, then click the existing icon or use Ctrl+X (⌘X on Mac). Input fields and editors retain native Cut behavior. Copying or highlighting alone never sends a request.
 4. **News** searches for recent developments. **Explain a little more** performs a fresh web search before the existing detailed explanation. **Keep it short** restores the short cached answer. Time-sensitive selections also use search.
@@ -28,4 +28,4 @@ node tests/wasm-offline-browser.cjs
 python3 tools/package-wasm-offline.py
 ```
 
-The API suite uses synthetic keys and controlled responses; it makes no paid API calls. A real account smoke test is separate. Other extension variants retain their own behavior. This is the session-key security update; v0.2.0 packages remain historical artifacts.
+The API suite uses synthetic keys and controlled responses; it makes no paid API calls. A real account smoke test is separate. Other extension variants retain their own behavior. Version 0.2.2 updates the homepage, privacy and practice links; it preserves the v0.2.1 session-key security behavior. Earlier packages remain historical artifacts.
