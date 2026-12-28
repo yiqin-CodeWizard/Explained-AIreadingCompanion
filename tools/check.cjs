@@ -13,7 +13,7 @@ const css = fs.readFileSync(path.join(extension, 'reader.css'), 'utf8');
 const generated = fs.readFileSync(path.join(extension, 'reader-styles.js'), 'utf8');
 const embeddedCSS = JSON.parse(generated.replace(/^globalThis\.ExplainedReaderCSS = /, '').trim().replace(/;$/, ''));
 assert.equal(embeddedCSS, css, 'Run npm run package to regenerate reader-styles.js');
-for (const folder of [extension, path.join(root, 'tests'), path.join(root, 'tools'), path.join(root, 'site'), path.join(root, 'site/assets')]) {
+for (const folder of [extension, path.join(root, 'tests'), path.join(root, 'tools'), path.join(root, 'site')]) {
   for (const file of fs.readdirSync(folder).filter(name => /\.(js|cjs)$/.test(name))) {
     const result = spawnSync(process.execPath, ['--check', path.join(folder, file)], { encoding: 'utf8' });
     assert.equal(result.status, 0, result.stderr);

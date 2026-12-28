@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 let saving = false;
 let opening = false;
-const siteURL = 'https://yiqin-codewizard.github.io/explained-site/';
+const siteURL = 'https://utopia-ft.com/';
 function complete(focus = false) {
   $('setup').hidden = true;
   $('complete').hidden = false;
@@ -58,7 +58,7 @@ $('done').onclick = async () => {
       $('enable').focus();
       return;
     }
-    const languagePath = { en: '', 'zh-CN': 'zh-cn/', 'zh-TW': 'zh-tw/' }[prefs.language];
+    const languagePath = { en: 'try/', 'zh-CN': 'zh-cn/try/', 'zh-TW': 'zh-tw/try/' }[prefs.language] || 'try/';
     const url = new URL(languagePath, siteURL);
     url.searchParams.set('entry', 'welcome');
     url.hash = 'practice';
