@@ -32,4 +32,4 @@ This policy applies to this variant's v0.2.1 API edition. Other variants and ear
 
 Explained’s use of information received from Google/Chrome APIs will adhere to the Chrome Web Store User Data Policy, including its Limited Use requirements. The developer does not sell user data, use it for personalized advertising or unrelated purposes, or use it for creditworthiness or lending decisions.
 
-Full policy and support: https://www.utopia-ft.com/privacy.html. These commitments describe the extension and developer and do not promise zero retention or no training by DeepSeek.
+Full policy and support: https://github.com/yiqin-CodeWizard/explained-site/blob/main/PRIVACY.md. These commitments describe the extension and developer and do not promise zero retention or no training by DeepSeek.

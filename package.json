@@ -8,8 +8,6 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "prototype": "python3 -m http.server 4173 --bind 127.0.0.1",
-    "build:site": "node tools/build-site.cjs",
-    "dev:site": "npm run build:site && python3 -m http.server 4174 --bind 127.0.0.1 --directory _site",
     "test:site": "node tests/site.test.cjs",
     "test": "node --test tests/contracts.test.cjs tests/bridge.test.cjs tests/stream-decoder.test.cjs tests/wasm-offline-api.test.cjs",
     "test:api": "node --test tests/wasm-offline-api.test.cjs",

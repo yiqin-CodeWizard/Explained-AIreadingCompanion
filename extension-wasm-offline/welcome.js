@@ -3,7 +3,7 @@ let saving = false;
 let opening = false;
 let configured = false;
 const editing = new URL(location.href).searchParams.get('edit') === '1';
-const siteURL = 'https://yiqin-codewizard.github.io/explained-site/';
+const siteURL = 'https://utopia-ft.com/';
 function complete(focus = false) {
   $('setup').hidden = true; $('complete').hidden = false;
   if (focus) $('complete-title').focus();
@@ -69,7 +69,7 @@ $('done').onclick = async () => {
     ]);
     const prefs = Explained.settings(stored.settings);
     if (!prefs.consent || !prefs.enabled || connection?.status !== 'configured') { configured = false; $('api-key').required = true; $('api-key').placeholder = 'Paste your DeepSeek API key'; $('setup').hidden = false; $('complete').hidden = true; $('api-key').focus(); return; }
-    const languagePath = { en: '', 'zh-CN': 'zh-cn/', 'zh-TW': 'zh-tw/' }[prefs.language];
+    const languagePath = { en: 'try/', 'zh-CN': 'zh-cn/try/', 'zh-TW': 'zh-tw/try/' }[prefs.language] || 'try/';
     const url = new URL(languagePath, siteURL);
     url.searchParams.set('entry', 'welcome'); url.hash = 'practice';
     await chrome.tabs.create({ url: url.href, active: true }); window.close();

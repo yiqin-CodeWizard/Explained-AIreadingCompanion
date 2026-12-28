@@ -306,7 +306,7 @@ async function select(page, selector, phrase) {
     await welcome.evaluate(() => { window.testClosed = false; window.close = () => { window.testClosed = true; }; });
     await welcome.getByRole('button', { name: 'Start exploring' }).click();
     await welcome.waitForFunction(() => testClosed);
-    check(await welcome.evaluate(() => testOpenedTabs.length === 1 && testOpenedTabs[0].url === 'https://yiqin-codewizard.github.io/explained-site/?entry=welcome#practice' && testOpenedTabs[0].active), 'Start exploring opens the public practice welcome view before closing setup');
+    check(await welcome.evaluate(() => testOpenedTabs.length === 1 && testOpenedTabs[0].url === 'https://utopia-ft.com/try/?entry=welcome#practice' && testOpenedTabs[0].active), 'Start exploring opens the public practice welcome view before closing setup');
     check(await welcome.evaluate(() => testMessages.length === 0 && testControlMessages.length === 0), 'Opening the practice article makes no lookup or DeepSeek connection request');
     await welcome.goto(base + '/' + edition + '/welcome.html');
     await welcome.waitForFunction(() => !document.getElementById('enable').disabled);
@@ -320,7 +320,7 @@ async function select(page, selector, phrase) {
     await welcome.evaluate(() => { window.testTabOpenError = false; });
     await welcome.getByRole('button', { name: 'Start exploring' }).click();
     await welcome.waitForFunction(() => testClosed);
-    check(await welcome.evaluate(() => testOpenedTabs[0].url === 'https://yiqin-codewizard.github.io/explained-site/zh-tw/?entry=welcome#practice'), 'The welcome handoff uses the extension explanation language');
+    check(await welcome.evaluate(() => testOpenedTabs[0].url === 'https://utopia-ft.com/zh-tw/try/?entry=welcome#practice'), 'The welcome handoff uses the extension explanation language');
     await welcome.goto(base + '/' + edition + '/welcome.html');
     await welcome.waitForFunction(() => !document.getElementById('enable').disabled);
     await welcome.evaluate(() => { window.testClosed = false; window.close = () => { window.testClosed = true; }; });
